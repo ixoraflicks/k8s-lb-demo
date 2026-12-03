@@ -14,7 +14,7 @@ jobs:
       - name: Log in to Docker Hub
         uses: docker/login-action@v3
         with:
-          username: ${{ ixoraflicks }}
+          username: ${{ ixoraflicks@gmail.com }}
           password: ${{ dckr_pat_ffMVIEAdp6xviLwQERQVcp5ceV4 }}
 
       - name: Build and push Docker image
@@ -22,7 +22,7 @@ jobs:
         with:
           context: ./app
           push: true
-          tags: ${{ ixoraflicks }}/lb-check-app:latest
+          tags: ${{ ixoraflicks@gmail.com }}/lb-check-app:latest
 
   deploy-to-vm:
     needs: build-and-push
